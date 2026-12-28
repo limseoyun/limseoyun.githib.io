@@ -2,12 +2,12 @@
 const profile = {
   name: {en: "Seoyun Lim", ko: "임서윤"},
   initials: "SL",
-  photo: "", // 예: "profile.jpg" (이 파일과 같은 폴더에 넣기)
+  photo: "profile.jpg", 
   role: {en:"Personal academic homepage", ko:"개인 학술 홈페이지"},
   affiliation: {en:"", ko:""},
   location: "",
   email: "im.seoyune@gmail.com",
-  github: "https://github.com/limseoyun", 
+  github: "github.com/limseoyun", 
   cv: "", // 예: "cv.pdf"
   scholar: "", 
   lab: "", // 본인 소속 연구실인 경우에만 주소를 입력하세요.
@@ -67,7 +67,7 @@ const profile = {
   {
     date: "2026.01",
     title: {
-      en: "Joined CNCS as an Undergraduate Researcher",
+      en: "Undergraduate Research Student at CNCS Lab",
       ko: "CNCS 학부연구생 활동 시작"
     },
     text: {
