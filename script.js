@@ -7,9 +7,9 @@ const profile = {
   affiliation: {en:"", ko:""},
   location: "",
   email: "im.seoyune@gmail.com",
-  github: "", // 예: "https://github.com/limseoyun"
+  github: "https://github.com/limseoyun", 
   cv: "", // 예: "cv.pdf"
-  scholar: "", // 예: "https://scholar.google.com/citations?user=..."
+  scholar: "", 
   lab: "", // 본인 소속 연구실인 경우에만 주소를 입력하세요.
   bio: {
     en:"Welcome to my personal homepage. This site is a place to share academic interests, projects, publications, and updates.",
