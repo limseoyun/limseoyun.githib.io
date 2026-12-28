@@ -1,7 +1,7 @@
 
 const profile = {
   name: {en: "Seoyun Lim", ko: "임서윤"},
-  initials: "SL",
+  initials: "Yun",
   photo: "", 
   role: {en:"Personal academic homepage", ko:"개인 학술 홈페이지"},
   affiliation: {en:"", ko:""},
