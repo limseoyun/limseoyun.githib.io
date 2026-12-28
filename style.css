@@ -4,3 +4,7 @@
 @media(max-width:700px){html{scroll-padding-top:120px}.nav{height:auto;padding:12px 19px;flex-wrap:wrap;gap:9px}.navlinks{order:3;width:100%;overflow-x:auto;gap:19px;padding:2px 0 4px;scrollbar-width:none}.navlinks::-webkit-scrollbar{display:none}.brand{font-size:17px}.layout{display:block;padding:24px 19px 40px}.profile{position:static;margin-bottom:30px;display:grid;grid-template-columns:86px minmax(0,1fr);gap:4px 17px;align-items:center;padding:19px}.portrait{grid-row:1/span 3;width:86px;height:86px;font-size:28px;margin:0}.profile h2,.local-name,.role{text-align:left;align-self:center}.profile h2{font-size:22px}.local-name{margin:0}.role{margin:0}.profile-meta,.actions{grid-column:1/-1;margin-top:13px}.profile-meta{padding-top:13px}.actions{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{padding-top:0}.intro h1{font-size:43px}.intro .lede{font-size:16px}.entry{grid-template-columns:85px minmax(0,1fr);gap:10px}.footer{padding:17px 19px}.heading h2{font-size:22px}}
 @media(max-width:420px){.cards{grid-template-columns:1fr}.card{padding:16px}.entry{grid-template-columns:1fr;gap:4px}.intro h1{font-size:37px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.profile-meta,
+.profile .actions {
+    display: none;
+}
