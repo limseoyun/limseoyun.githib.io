@@ -2,7 +2,7 @@
 const profile = {
   name: {en: "Seoyun Lim", ko: "임서윤"},
   initials: "SL",
-  photo: "profile.jpg", 
+  photo: "", 
   role: {en:"Personal academic homepage", ko:"개인 학술 홈페이지"},
   affiliation: {en:"", ko:""},
   location: "",
@@ -46,7 +46,7 @@ const profile = {
   // {date:"2026 – Present",title:{en:"Degree / University",ko:"학위 / 대학교"},text:{en:"Department",ko:"학과"},links:[]},
   education: [
   {
-    date: "Present",
+    date: "2025.03.02 ~ Present",
     title: {
       en: "Kwangwoon University",
       ko: "광운대학교"
