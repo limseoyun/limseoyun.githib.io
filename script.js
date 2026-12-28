@@ -1,17 +1,13 @@
-/* ==============================================================
-   PERSONAL INFORMATION — EDIT THIS BLOCK BEFORE PUBLICATION.
-   개인정보 수정: 이 부분에서 이름, 이메일, 소속, 논문 등만 변경하세요.
-   빈 값은 화면에 링크로 표시되지 않습니다.
-   ============================================================== */
+
 const profile = {
-  name: {en: "Seoyun Lim", ko: "임서윤"}, // 영문 표기는 임시입니다. 공식 표기에 맞춰 수정하세요.
+  name: {en: "Seoyun Lim", ko: "임서윤"},
   initials: "SL",
   photo: "", // 예: "profile.jpg" (이 파일과 같은 폴더에 넣기)
   role: {en:"Personal academic homepage", ko:"개인 학술 홈페이지"},
   affiliation: {en:"", ko:""},
   location: "",
-  email: "",
-  github: "", // 예: "https://github.com/아이디"
+  email: "im.seoyune@gmail.com",
+  github: "", // 예: "https://github.com/limseoyun"
   cv: "", // 예: "cv.pdf"
   scholar: "", // 예: "https://scholar.google.com/citations?user=..."
   lab: "", // 본인 소속 연구실인 경우에만 주소를 입력하세요.
@@ -19,14 +15,33 @@ const profile = {
     en:"Welcome to my personal homepage. This site is a place to share academic interests, projects, publications, and updates.",
     ko:"안녕하세요. 개인 홈페이지에 오신 것을 환영합니다. 학술적 관심 분야, 프로젝트, 논문 및 새로운 소식을 기록하는 공간입니다."
   },
-  // 아래는 참고 연구실의 연구 분야를 바탕으로 만든 예시이며, 실제 관심사로 수정하세요.
-  researchExamples: true,
+  
+  // Research interests
+  researchExamples: false,
   interests: [
-    {title:{en:"Cryptography",ko:"암호학"}, text:{en:"Cryptographic primitives, protocols, and their secure implementation.",ko:"암호 알고리즘, 프로토콜 및 안전한 구현."}},
-    {title:{en:"Cyber Security",ko:"사이버 보안"}, text:{en:"Protecting systems and networks against security threats.",ko:"보안 위협으로부터 시스템과 네트워크를 보호하는 기술."}},
-    {title:{en:"Authentication & Privacy",ko:"인증 및 프라이버시"}, text:{en:"Identity verification, privacy protection, and secure communication.",ko:"사용자 인증, 개인정보 보호 및 안전한 통신."}},
-    {title:{en:"Security Analysis",ko:"보안 분석"}, text:{en:"Examining vulnerabilities and evaluating security mechanisms.",ko:"취약점 분석과 보안 기술 평가."}}
+    {
+      title: { en: "Cryptography", ko: "암호학" },
+      text: {
+        en: "The study of encryption algorithms, cryptographic protocols, and secure communication.",
+        ko: "암호 알고리즘과 암호 프로토콜 및 안전한 통신 기술 연구."
+      }
+    },
+    {
+      title: { en: "Digital Forensics", ko: "디지털 포렌식" },
+      text: {
+        en: "The investigation and analysis of digital evidence to identify security incidents and cybercrimes.",
+        ko: "디지털 증거를 수집하고 분석하여 보안 사고와 사이버 범죄를 조사하는 기술 연구."
+      }
+    },
+    {
+      title: { en: "Reverse Engineering", ko: "리버스 엔지니어링" },
+      text: {
+        en: "The analysis of software and systems to understand their internal structures and behaviors.",
+        ko: "소프트웨어와 시스템의 내부 구조 및 동작 원리를 분석하는 기술 연구."
+      }
+    }
   ],
+   
   // 항목 추가 예시:
   // {date:"2026 – Present",title:{en:"Degree / University",ko:"학위 / 대학교"},text:{en:"Department",ko:"학과"},links:[]},
   education: [],
