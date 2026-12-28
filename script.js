@@ -44,13 +44,39 @@ const profile = {
    
   // 항목 추가 예시:
   // {date:"2026 – Present",title:{en:"Degree / University",ko:"학위 / 대학교"},text:{en:"Department",ko:"학과"},links:[]},
-  education: [],
+  education: [
+  {
+    date: "Present",
+    title: {
+      en: "Kwangwoon University",
+      ko: "광운대학교"
+    },
+    text: {
+      en: "Undergraduate Student",
+      ko: "학부 재학 중"
+    },
+    links: []
+  }
+],
   // {date:"2026",title:{en:"Paper title",ko:"논문 제목"},text:{en:"Authors · Journal / Conference",ko:"저자 · 학술지 / 학술대회"},links:[{label:"DOI",url:"https://doi.org/..."}]},
   publications: [],
   // {date:"2026",title:{en:"Project title",ko:"프로젝트 이름"},text:{en:"Project description",ko:"프로젝트 설명"},links:[{label:"GitHub",url:"https://github.com/..."}]},
   projects: [],
   // {date:"2026.12",title:{en:"News title",ko:"소식 제목"},text:{en:"Details",ko:"자세한 내용"},links:[]},
-  news: []
+  news: [
+  {
+    date: "2026.01",
+    title: {
+      en: "Joined CNCS as an Undergraduate Researcher",
+      ko: "CNCS 학부연구생 활동 시작"
+    },
+    text: {
+      en: "",
+      ko: ""
+    },
+    links: []
+  }
+]
 };
 const strings = {
   en:{eyebrow:"Personal homepage",hello:"Hello, I’m",about:"About",research:"Research interests",education:"Education & experience",publications:"Publications",projects:"Projects",news:"News",contact:"Contact",researchNav:"Research",educationNav:"Education",publicationsNav:"Publications",projectsNav:"Projects",newsNav:"News",contactNav:"Contact",researchSample:"Suggested research topics — examples to customize.",emptyEducation:"Education and experience will be added here.",emptyPublications:"Publications will be listed here.",emptyProjects:"Projects will be listed here.",emptyNews:"Updates will be posted here.",contactEmpty:"Contact details will be added here.",contactReady:"Feel free to get in touch using the links below.",top:"Back to top ↑",cv:"Download CV",lab:"Research lab",scholar:"Google Scholar"},
@@ -80,7 +106,11 @@ function render(){
   if(profile.scholar){$("actions").append(link(t.scholar+" ↗",profile.scholar,"btn"));$("contact-links").append(link(t.scholar+" ↗",profile.scholar,"btn"))}
   if(profile.lab)$("actions").append(link(t.lab+" ↗",profile.lab,"btn"));
   if(profile.email)$("contact-links").prepend(link("Email", "mailto:"+profile.email,"btn primary"));
-  $("contact-note").textContent=$("contact-links").children.length?t.contactReady:t.contactEmpty;
+  $("contact-links").replaceChildren();
+  $("contact-note").style.whiteSpace = "pre-line";
+  $("contact-note").textContent =
+    "Email: " + profile.email + "\n" +
+    "GitHub: " + profile.github;
   const research=$("research-list");research.replaceChildren();
   if(profile.researchExamples){const note=el("p","empty",t.researchSample);note.style.gridColumn="1/-1";research.append(note)}
   for(const item of profile.interests){const c=el("article","card");c.append(el("span","accent"),el("h3","",tr(item.title)),el("p","",tr(item.text)));research.append(c)}
